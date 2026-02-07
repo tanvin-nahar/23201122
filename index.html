@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tanvin Aktar Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+/* Navbar */
+nav{
+    background:#020617;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+
+nav h2{
+    color:#38bdf8;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* Hero */
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero img{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    border:4px solid #38bdf8;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.hero span{
+    color:#38bdf8;
+}
+
+.hero p{
+    color:#cbd5e1;
+    margin-top:10px;
+}
+
+/* Card */
+.card{
+    background:#020617;
+    width:75%;
+    margin:30px auto;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 0 15px rgba(0,0,0,0.4);
+}
+
+h2{
+    margin-bottom:15px;
+    color:#38bdf8;
+}
+
+/* Skills */
+.skills p{
+    padding:6px;
+    font-size:17px;
+}
+
+/* Education */
+.edu{
+    margin:10px 0;
+}
+
+/* Gallery */
+.gallery img{
+    width:200px;
+    margin:10px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.1);
+}
+
+/* Buttons */
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    background:#38bdf8;
+    color:black;
+    padding:10px 18px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h2>Tanvin</h2>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Skills</a>
+        <a href="#">Education</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <img src="image/tanvin.jpg" alt="Profile">
+    <h1>Hi, I'm <span>Tanvin Aktar Konok</span></h1>
+    <p>CSE Student | C | C++ | Python | Future Web Developer</p>
+</section>
+
+<!-- Skills -->
+<div class="card">
+    <h2>Skills</h2>
+    <div class="skills">
+        <p>✔ C Programming</p>
+        <p>✔ C++</p>
+        <p>✔ Python</p>
+        <p>✔ HTML & CSS</p>
+        <p>✔ Learning JavaScript</p>
+    </div>
+</div>
+
+<!-- Education -->
+<div class="card">
+    <h2>Education</h2>
+    <div class="edu">
+        <h3>University of Asia Pacific</h3>
+        <p>BSc in Computer Science & Engineering (Ongoing)</p>
+    </div>
+
+    <div class="edu">
+        <h3>Web Development</h3>
+        <p>Learning HTML, CSS, JavaScript</p>
+    </div>
+</div>
+
+<!-- Gallery -->
+<div class="card">
+    <h2>My Photos</h2>
+    <div class="gallery">
+        <img src="image/konok.png" alt="konok">
+        <img src="image/aktar.png" alt="aktar">
+    </div>
+</div>
+
+<!-- Contact -->
+<div class="card" style="text-align:center;">
+    <h2>Contact</h2>
+
+    <p>
+        Email:
+        <a href="mailto:tanvinn4@gmail.com" style="color:#38bdf8; text-decoration:none;">
+            tanvinn4@gmail.com
+        </a>
+    </p>
+
+    <a class="btn" href="https://github.com/tanvin-nahar" target="_blank">
+        Visit My GitHub
+    </a>
+</div>
+
+</body>
+</html>
