@@ -2,201 +2,246 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Tanvin Aktar Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tanvin's Portfolio</title>
 
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:'Segoe UI', sans-serif;
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9fafb;  /* very light background */
+    color: #333;               /* dark text */
 }
 
-body{
-    background:#0f172a;
-    color:white;
+/* Header */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+    background: linear-gradient(135deg, #e0f2fe, #f0f9ff); /* soft blue */
+    color: #1e3a8a;
+    padding: 40px 0;
 }
 
-/* Navbar */
-nav{
-    background:#020617;
-    padding:15px 40px;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    position:sticky;
-    top:0;
+header img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #60a5fa;
+    object-fit: cover;
 }
 
-nav h2{
-    color:#38bdf8;
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
 }
 
-nav a{
-    color:white;
-    text-decoration:none;
-    margin-left:20px;
-    font-weight:500;
+header p {
+    margin: 0;
+    font-size: 1.2em;
 }
 
-nav a:hover{
-    color:#38bdf8;
+/* Sections */
+section {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 10px;
 }
 
-/* Hero */
-.hero{
-    text-align:center;
-    padding:60px 20px;
+h2 {
+    color: #2563eb;   /* soft blue */
+    text-align: center;
+    margin-bottom: 20px;
 }
 
-.hero img{
-    width:170px;
-    height:170px;
+.education-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.edu-box {
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+}
+
+/* Box style */
+.box {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* About Me Flex */
+.about-flex {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.about-flex img {
+    width:150px;
+    height:150px;
     border-radius:50%;
-    border:4px solid #38bdf8;
-    object-fit:cover;
-    margin-bottom:15px;
+    object-fit: cover;
+    border:2px solid #60a5fa;
 }
 
-.hero h1{
-    font-size:40px;
+/* Project links */
+.project a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
 }
 
-.hero span{
-    color:#38bdf8;
+.project a:hover {
+    text-decoration: underline;
 }
 
-.hero p{
-    color:#cbd5e1;
-    margin-top:10px;
+/* Contact links */
+.contact a {
+    display: inline-block;
+    margin-right: 15px;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
 }
 
-/* Card */
-.card{
-    background:#020617;
-    width:75%;
-    margin:30px auto;
-    padding:25px;
-    border-radius:12px;
-    box-shadow:0 0 15px rgba(0,0,0,0.4);
+.contact a:hover {
+    text-decoration: underline;
 }
 
-h2{
-    margin-bottom:15px;
-    color:#38bdf8;
-}
-
-/* Skills */
-.skills p{
-    padding:6px;
-    font-size:17px;
-}
-
-/* Education */
-.edu{
-    margin:10px 0;
-}
-
-/* Gallery */
-.gallery img{
-    width:200px;
-    margin:10px;
-    border-radius:10px;
-    transition:0.3s;
-}
-
-.gallery img:hover{
-    transform:scale(1.1);
-}
-
-/* Buttons */
-.btn{
-    display:inline-block;
-    margin-top:15px;
-    background:#38bdf8;
-    color:black;
-    padding:10px 18px;
-    border-radius:8px;
-    text-decoration:none;
-    font-weight:bold;
-}
-
-.btn:hover{
-    background:white;
+/* Footer */
+footer {
+    background-color: #f1f5f9;
+    color: #555;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
 }
 </style>
 </head>
 
 <body>
 
-<!-- Navbar -->
-<nav>
-    <h2>Tanvin</h2>
-    <div>
-        <a href="#">Home</a>
-        <a href="#">Skills</a>
-        <a href="#">Education</a>
-        <a href="#">Contact</a>
-    </div>
-</nav>
+<!-- Header -->
+<header>
+    <img src="image/tanvin.jpg" alt="Tanvin Nahar">
+    <h1>Tanvin Nahar</h1>
+    <p>Aspiring Web & Database Developer</p>
+</header>
 
-<!-- Hero Section -->
-<section class="hero">
-    <img src="image/tanvin.jpg" alt="Profile">
-    <h1>Hi, I'm <span>Tanvin Aktar Konok</span></h1>
-    <p>CSE Student | C | C++ | Python | Future Web Developer</p>
+<!-- About Me -->
+<section id="about">
+    <h2>About Me</h2>
+    <div class="box about-flex">
+        <div>
+            <p>Hello! I am Tanvin, a passionate web and database developer.</p>
+            <p>I enjoy building projects that solve real-world problems.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Education -->
+<section id="education">
+    <h2>Education</h2>
+    <div class="education-row">
+        <div class="box edu-box">
+            <h3>BSc in Computer Science</h3>
+            <p>University of Asia Pacific</p>
+            <p><strong>Status:</strong> Currently Studying</p>
+        </div>
+        <div class="box edu-box">
+            <h3>Higher Secondary Certificate (HSC)</h3>
+            <p>Sujanagor Nizzam-Uddin Degree College</p>
+            <p><strong>Year:</strong> 2021</p>
+        </div>
+        <div class="box edu-box">
+            <h3>Secondary School Certificate (SSC)</h3>
+            <p>Sujanagor Pilot Model High School</p>
+            <p><strong>Year:</strong> 2019</p>
+        </div>
+    </div>
 </section>
 
 <!-- Skills -->
-<div class="card">
+<section id="skills">
     <h2>Skills</h2>
-    <div class="skills">
-        <p>✔ C Programming</p>
-        <p>✔ C++</p>
-        <p>✔ Python</p>
-        <p>✔ HTML & CSS</p>
-        <p>✔ Learning JavaScript</p>
+    <div class="box">
+        <p>I have learned several programming languages in my university:</p>
+        <ul>
+            <li>HTML, CSS, Java</li>
+            <li>Python, C</li>
+            <li>SQL</li>
+        </ul>
     </div>
-</div>
+</section>
 
-<!-- Education -->
-<div class="card">
-    <h2>Education</h2>
-    <div class="edu">
-        <h3>University of Asia Pacific</h3>
-        <p>BSc in Computer Science & Engineering (Ongoing)</p>
+<!-- Projects -->
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="box project">
+        <h3>Java Project (University)</h3>
+        <p>A Java-based project developed as part of university coursework.</p>
+        <p><strong>Technologies:</strong> Java</p>
+        <p>
+            Project Link:
+            <a href="https://github.com/tanvin-nahar/java-project/blob/main/Car-rental-system-using-java-main.zip" target="_blank">View on GitHub</a>
+        </p>
     </div>
 
-    <div class="edu">
-        <h3>Web Development</h3>
-        <p>Learning HTML, CSS, JavaScript</p>
+    <div class="box project">
+        <h3>DBMS / SQL Project (University)</h3>
+        <p>A database management project for storing and managing data.</p>
+        <p><strong>Technologies:</strong> SQL, DBMS</p>
+        <p>
+            Project Link:
+            <a href="https://github.com/tanvin-nahar/DBMS/blob/main/Grey%20Orange%20Cat%20Cute%20Simple%20Group%20Project%20Proposal%20Presentation%20(1).pdf" target="_blank">View on GitHub</a>
+        </p>
     </div>
-</div>
+</section>
 
-<!-- Gallery -->
-<div class="card">
-    <h2>My Photos</h2>
-    <div class="gallery">
-        <img src="image/konok.png" alt="konok">
-        <img src="image/aktar.png" alt="aktar">
+<!-- Experience -->
+<section id="experience">
+    <h2>Experience</h2>
+
+    <div class="box">
+        <h3>2.1 Java Project (Academic)</h3>
+        <p>Completed a Java project as part of university coursework. Worked on basic logic, problem solving, and program structure.</p>
+        <p><strong>Technologies:</strong> Java</p>
     </div>
-</div>
+
+    <div class="box">
+        <h3>2.2 DBMS Project (Academic)</h3>
+        <p>Completed a DBMS project using SQL. Worked on creating tables and performing insert, update, delete, and search operations.</p>
+        <p><strong>Technologies:</strong> SQL, DBMS</p>
+    </div>
+</section>
 
 <!-- Contact -->
-<div class="card" style="text-align:center;">
+<section id="contact">
     <h2>Contact</h2>
+    <div class="box contact">
+        <p>You can reach me via:</p>
+        <a href="mailto:yourmail@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/tanvin-nahar-bb255237b" target="_blank">LinkedIn</a>
+        <a href="https://github.com/tanvin-nahar" target="_blank">GitHub</a>
+    </div>
+</section>
 
-    <p>
-        Email:
-        <a href="mailto:tanvinn4@gmail.com" style="color:#38bdf8; text-decoration:none;">
-            tanvinn4@gmail.com
-        </a>
-    </p>
-
-    <a class="btn" href="https://github.com/tanvin-nahar" target="_blank">
-        Visit My GitHub
-    </a>
-</div>
+<!-- Footer -->
+<footer>
+    &copy; 2026 Tanvin Nahar. All Rights Reserved.
+</footer>
 
 </body>
 </html>
